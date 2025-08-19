@@ -1,0 +1,71 @@
+table MEDIDAS
+	lineageTag: dbcfbd10-f56e-4880-a468-dd3a4706745b
+
+	measure 'FAT INADIMPLENTE' =
+			CALCULATE(SUM(F_BASE[Mensalidade])
+			                    , FILTER('din_situação', 'din_situação'[Situação] = "NÃO PAGO"))
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: 028c911e-6c07-49d3-ac75-e5c72227e4ff
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure 'TT MATRICULAS' = COUNTA(F_BASE[Matricula])
+		formatString: 0
+		lineageTag: 41a301da-a862-4ad4-8d16-6833b53eab5a
+
+	measure 'MEDIA IDADE' = AVERAGE(F_BASE[IDADE])
+		lineageTag: b8d5bffb-b0a0-4d55-9b6c-a8018667b112
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure FAT =
+			CALCULATE(SUM(F_BASE[Mensalidade])
+			        ,FILTER('din_situação', 'din_situação'[Situação] = "PAGO"))
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: 0f7e6213-d1fb-407a-9f51-9835ac74058d
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	measure '% PROC TT' =
+			
+			
+			VAR ValorFiltro = CALCULATE(SUM(F_BASE[Mensalidade]) , ALL(F_BASE))
+			
+			VAR ValorVenda = [FAT]
+			RETURN
+			
+			DIVIDE(ValorVenda, ValorFiltro)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 85853678-0312-4b5d-9486-26132d735f17
+
+	measure '% NÃO PAGO' = FORMAT(DIVIDE([TT NÃO PAGO], [TT MATRICULAS]), "PERCENT")
+		lineageTag: 46c7c6b3-f53c-44d0-aebf-24b8e266c4f6
+
+	measure 'FAT REAIS' = FORMAT([FAT], "R$ #,##0.00")
+		lineageTag: b39987cf-af11-41ef-9ac9-6c8463538ce1
+
+	measure 'TOTAL INADIMPLENTES' =
+			CALCULATE(COUNTA(F_BASE[Mensalidade])
+			                        , FILTER('din_situação', 'din_situação'[Situação] = "NÃO PAGO"))
+		formatString: 0
+		lineageTag: b0cf41b2-b2f0-46e5-a973-6f72c93cb1ad
+
+	measure 'TT PAGO' = CALCULATE(COUNTA(F_BASE[Mensalidade]), FILTER('din_situação', 'din_situação'[Situação] = "PAGO"))
+		formatString: 0
+		lineageTag: b43ade5b-b712-4399-b6da-8f7aacc0f038
+
+	measure '% PAGO' = FORMAT(DIVIDE([TT PAGO], [TT MATRICULAS]), "PERCENT")
+		lineageTag: f5aa65bc-04b3-4eae-aba0-4f652b41b622
+
+	partition MEDIDAS = m
+		mode: import
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Coluna 1" = _t]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"Coluna 1", type text}}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Tipo Alterado",{"Coluna 1"})
+				in
+				    #"Colunas Removidas"
+
+	annotation PBI_ResultType = Table
+

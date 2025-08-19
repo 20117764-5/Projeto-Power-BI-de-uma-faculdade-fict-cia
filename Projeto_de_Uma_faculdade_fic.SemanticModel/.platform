@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Projeto_de_Uma_faculdade_fic"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a4ecb30d-308b-42cd-9ac3-d90931fdaf4d"
+  }
+}

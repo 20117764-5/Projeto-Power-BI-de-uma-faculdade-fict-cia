@@ -1,0 +1,104 @@
+table 'MEDIDAS ALUNOS'
+	lineageTag: 7a7a9eff-0293-474e-b74e-4dc029eef377
+
+	measure 'NOME ALUNO' = SELECTEDVALUE(F_BASE[Alunos], "Nenhum Selecionado")
+		lineageTag: 3a9e20d4-f1ec-4ad2-a668-d0bdafdf5272
+
+	measure ENDEREÇO = SELECTEDVALUE(F_BASE[End], "-")
+		lineageTag: 212004b9-cce1-475f-a8fa-fed98266a0a8
+
+	measure CPF = SELECTEDVALUE(F_BASE[CPF], "-")
+		lineageTag: 3706c027-3522-4fed-9d14-cfe4a53f3593
+
+	measure MESALIDADE =
+			
+			VAR MENS = SELECTEDVALUE(F_BASE[Mensalidade], "-")
+			VAR TXT = "R$ "
+			
+			RETURN
+			
+			CONCATENATE(TXT, MENS)
+		lineageTag: 1424504e-bcee-49ad-9ef7-8d3377a2a216
+
+	measure TURNO =
+			
+			
+			VAR TURN = SELECTEDVALUE(F_BASE[Turno], "-")
+			
+			RETURN
+			TURN
+		lineageTag: fc4ba2bf-12cf-4c40-a575-91ee85b92647
+
+	measure SEXO =
+			
+			
+			VAR SEX = SELECTEDVALUE(F_BASE[GENERO], "-")
+			
+			RETURN
+			SEX
+		lineageTag: c501ca2b-f9b3-42e9-9866-e19fc1c1f976
+
+	measure IDADE = ```
+			
+			
+			VAR ANOS = SELECTEDVALUE(F_BASE[IDADE], "-")
+			VAR TXT = "IDADE: "
+			
+			RETURN
+			CONCATENATE(TXT, ANOS)
+			
+			```
+		lineageTag: d651fdb0-cfdf-408f-b56e-112c184181ee
+
+	measure CURSO =
+			
+			
+			VAR CURS = SELECTEDVALUE(F_BASE[Curso], "-")
+			VAR TXT = "CURSO: "
+			
+			RETURN
+			CONCATENATE(TXT, CURS)
+		lineageTag: 8da6fbba-f288-44b9-a962-2ddace4357cd
+
+	measure CAMPUS =
+			
+			
+			VAR POLO = SELECTEDVALUE(F_BASE[Campus], "-")
+			VAR TXT = "CAMPUS: "
+			
+			RETURN
+			CONCATENATE(TXT, POLO)
+		lineageTag: 10439374-49c9-4392-abb2-689f705e7282
+
+	measure DP =
+			
+			
+			VAR DPS = SELECTEDVALUE(F_BASE[DPS], "-")
+			VAR TXT = "DPS: "
+			
+			 RETURN
+			 CONCATENATE(TXT, DPS)
+		lineageTag: 21030568-e642-47fa-9784-fc6841236a5a
+
+	measure RA =
+			
+			
+			VAR RA = SELECTEDVALUE(F_BASE[Matricula], "-")
+			VAR TXT = "RA: "
+			
+			RETURN
+			CONCATENATE(TXT, RA)
+		lineageTag: 493b6b55-4aec-4963-8a51-47cccc7d0640
+
+	partition 'MEDIDAS ALUNOS' = m
+		mode: import
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Coluna 1" = _t]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"Coluna 1", type text}}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Tipo Alterado",{"Coluna 1"})
+				in
+				    #"Colunas Removidas"
+
+	annotation PBI_ResultType = Table
+

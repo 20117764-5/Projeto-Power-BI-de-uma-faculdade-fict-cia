@@ -1,0 +1,25 @@
+table din_PCD
+	lineageTag: d97dad79-6ecc-4872-9f1d-51543fe20c84
+
+	column PCD
+		dataType: string
+		lineageTag: 8c33b664-4331-4fb8-8ef1-447fa03bd5dc
+		summarizeBy: none
+		sourceColumn: PCD
+
+		annotation SummarizationSetBy = Automatic
+
+	partition din_PCD = m
+		mode: import
+		source =
+				let
+				    Fonte = F_BASE,
+				    #"Outras Colunas Removidas" = Table.SelectColumns(Fonte,{"PCD"}),
+				    #"Duplicatas Removidas" = Table.Distinct(#"Outras Colunas Removidas")
+				in
+				    #"Duplicatas Removidas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

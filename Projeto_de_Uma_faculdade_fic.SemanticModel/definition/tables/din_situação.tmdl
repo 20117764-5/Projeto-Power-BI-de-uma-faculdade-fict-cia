@@ -1,0 +1,25 @@
+table din_situação
+	lineageTag: 1770d39e-69a1-4f58-b41c-8d13e7596aee
+
+	column Situação
+		dataType: string
+		lineageTag: 1cc430aa-93ae-4b6c-9289-987c1691da3b
+		summarizeBy: none
+		sourceColumn: Situação
+
+		annotation SummarizationSetBy = Automatic
+
+	partition din_situação = m
+		mode: import
+		source =
+				let
+				    Fonte = F_BASE,
+				    #"Outras Colunas Removidas" = Table.SelectColumns(Fonte,{"Situação"}),
+				    #"Duplicatas Removidas" = Table.Distinct(#"Outras Colunas Removidas")
+				in
+				    #"Duplicatas Removidas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

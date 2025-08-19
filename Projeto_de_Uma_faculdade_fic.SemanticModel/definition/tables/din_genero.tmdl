@@ -1,0 +1,25 @@
+table din_genero
+	lineageTag: 10113a6b-a2b5-4f8d-bc92-508b6a7e75fb
+
+	column GENERO
+		dataType: string
+		lineageTag: 43468e59-5c62-43b1-a776-2f41baab5d6b
+		summarizeBy: none
+		sourceColumn: GENERO
+
+		annotation SummarizationSetBy = Automatic
+
+	partition din_genero = m
+		mode: import
+		source =
+				let
+				    Fonte = F_BASE,
+				    #"Outras Colunas Removidas" = Table.SelectColumns(Fonte,{"GENERO"}),
+				    #"Duplicatas Removidas" = Table.Distinct(#"Outras Colunas Removidas")
+				in
+				    #"Duplicatas Removidas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

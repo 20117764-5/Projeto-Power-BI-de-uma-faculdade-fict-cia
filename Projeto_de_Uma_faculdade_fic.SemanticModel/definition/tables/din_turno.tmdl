@@ -1,0 +1,25 @@
+table din_turno
+	lineageTag: ce257d23-2fe9-4043-b9c6-4a4ce762716c
+
+	column Turno
+		dataType: string
+		lineageTag: 91dbd859-e0cd-46ed-a92b-b297bdbc2c36
+		summarizeBy: none
+		sourceColumn: Turno
+
+		annotation SummarizationSetBy = Automatic
+
+	partition din_turno = m
+		mode: import
+		source =
+				let
+				    Fonte = F_BASE,
+				    #"Outras Colunas Removidas" = Table.SelectColumns(Fonte,{"Turno"}),
+				    #"Duplicatas Removidas" = Table.Distinct(#"Outras Colunas Removidas")
+				in
+				    #"Duplicatas Removidas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

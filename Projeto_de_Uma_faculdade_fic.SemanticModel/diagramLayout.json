@@ -1,0 +1,243 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 284.41820673937912,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 510.79273181242661,
+            "y": -50
+          },
+          "nodeIndex": "din_campus",
+          "nodeLineageTag": "eb863981-6e74-41e9-8456-4544f86c67c2",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 774.83583242560837,
+            "y": 548.2449280504311
+          },
+          "nodeIndex": "din_cursos",
+          "nodeLineageTag": "f1ec9d5f-cb57-4c09-ab9e-4e1bc1cd787e",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 401.43690644866359
+          },
+          "nodeIndex": "din_DPS",
+          "nodeLineageTag": "35b598b8-318e-4e5d-80da-37c410a97b33",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 939.72961733994021,
+            "y": 368.92823129937096
+          },
+          "nodeIndex": "din_estagio",
+          "nodeLineageTag": "77b3bbdf-526b-42c0-97f8-76dc751a3f42",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 77.0956198130416,
+            "y": 202.65772239719524
+          },
+          "nodeIndex": "din_exatas_humanas",
+          "nodeLineageTag": "73f387cd-4e3b-4cb6-8095-e995a7217189",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 156.15762635433612,
+            "y": 558.72856913294834
+          },
+          "nodeIndex": "din_genero",
+          "nodeLineageTag": "10113a6b-a2b5-4f8d-bc92-508b6a7e75fb",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 305.74094441602006,
+            "y": 715.34042494033963
+          },
+          "nodeIndex": "din_PCD",
+          "nodeLineageTag": "d97dad79-6ecc-4872-9f1d-51543fe20c84",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 725.84653450047256,
+            "y": 191.05292338150343
+          },
+          "nodeIndex": "din_situação",
+          "nodeLineageTag": "1770d39e-69a1-4f58-b41c-8d13e7596aee",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 586.83419142019341,
+            "y": 719.95499258655241
+          },
+          "nodeIndex": "din_turno",
+          "nodeLineageTag": "ce257d23-2fe9-4043-b9c6-4a4ce762716c",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 435.86303394348249,
+            "y": 206.65986038178761
+          },
+          "nodeIndex": "F_BASE",
+          "nodeLineageTag": "d1c3a87c-ccde-4e4e-8a1b-5ec43d463177",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1173.7296173399402,
+            "y": 384.9774962932762
+          },
+          "nodeIndex": "MEDIDAS",
+          "nodeLineageTag": "dbcfbd10-f56e-4880-a468-dd3a4706745b",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1407.7296173399402,
+            "y": 384.9774962932762
+          },
+          "nodeIndex": "MEDIDAS ALUNOS",
+          "nodeLineageTag": "7a7a9eff-0293-474e-b74e-4dc029eef377",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1429.9960634339579,
+            "y": 0.71443442339597851
+          },
+          "nodeIndex": "din_alunos",
+          "nodeLineageTag": "cbc921ec-1ac7-4aad-b4e4-7ded7280bf09",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1573.9302979664878,
+            "y": 217.48677454675294
+          },
+          "nodeIndex": "din_pego_dip",
+          "nodeLineageTag": "92ca0c0d-efcc-4138-b595-334764b31bc2",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1807.9302979664878,
+            "y": 384.9774962932762
+          },
+          "nodeIndex": "DIAL GAUGE",
+          "nodeLineageTag": "20af8fc2-850c-4e78-a803-e5f745f769ee",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2041.9302979664878,
+            "y": 384.9774962932762
+          },
+          "nodeIndex": "GERAL",
+          "nodeLineageTag": "1b3679ba-bd97-47e1-932e-a819fc808a23",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2275.9302979664881,
+            "y": 384.9774962932762
+          },
+          "nodeIndex": "din_form pgto",
+          "nodeLineageTag": "96a0a964-515f-4bf8-8099-02275806ef9a",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas as tabelas",
+      "zoomValue": 63.287087723234038,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas as tabelas",
+  "defaultDiagram": "Todas as tabelas"
+}

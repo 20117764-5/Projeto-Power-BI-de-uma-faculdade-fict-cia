@@ -1,0 +1,25 @@
+table din_campus
+	lineageTag: eb863981-6e74-41e9-8456-4544f86c67c2
+
+	column Campus
+		dataType: string
+		lineageTag: f74dd88b-d5d1-45d2-a84d-3305c502b33e
+		summarizeBy: none
+		sourceColumn: Campus
+
+		annotation SummarizationSetBy = Automatic
+
+	partition din_campus = m
+		mode: import
+		source =
+				let
+				    Fonte = F_BASE,
+				    #"Outras Colunas Removidas" = Table.SelectColumns(Fonte,{"Campus"}),
+				    #"Duplicatas Removidas" = Table.Distinct(#"Outras Colunas Removidas")
+				in
+				    #"Duplicatas Removidas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

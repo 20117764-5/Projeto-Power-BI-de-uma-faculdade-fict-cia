@@ -1,0 +1,36 @@
+table 'DIAL GAUGE'
+	lineageTag: 20af8fc2-850c-4e78-a803-e5f745f769ee
+
+	measure 'VALOR MIN' = 0
+		formatString: 0
+		lineageTag: 1293b56e-9ddd-49f8-8d5a-3db8c8c2b74a
+
+	measure LIMITE = [TT NÃO PAGO] -10
+		formatString: 0
+		lineageTag: 0eb15ab5-9374-48c5-8794-c4c4fa8659ea
+
+	measure INTERMEDIARIO = [TT NÃO PAGO] - 30
+		formatString: 0
+		lineageTag: 6fa3b3b2-54ae-4dc3-a7df-d100b8f266fa
+
+	measure 'TT MATRI LIMITE' = [TT NÃO PAGO] - 5
+		formatString: 0
+		lineageTag: dcaae2a0-81cb-4101-95e2-5aa8b95a5bb3
+
+	measure 'TT NÃO PAGO' = CALCULATE(COUNTA(F_BASE[Mensalidade]), FILTER('din_situação', 'din_situação'[Situação] = "NÃO PAGO"))
+		lineageTag: 3ed5f032-3442-4584-a3c8-a895717d8fd8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'DIAL GAUGE' = m
+		mode: import
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Coluna 1" = _t]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"Coluna 1", type text}}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Tipo Alterado",{"Coluna 1"})
+				in
+				    #"Colunas Removidas"
+
+	annotation PBI_ResultType = Table
+

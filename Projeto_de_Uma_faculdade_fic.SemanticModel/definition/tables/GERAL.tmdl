@@ -1,0 +1,61 @@
+table GERAL
+	lineageTag: 1b3679ba-bd97-47e1-932e-a819fc808a23
+
+	measure 'Qtd por Estágio' = COUNT(F_BASE[ESTAGIO])
+		formatString: 0
+		lineageTag: 46b4f4f7-9ae0-4806-bf54-04ff15a37181
+
+	measure 'Qtd por MATRICULA' = COUNT(F_BASE[Matricula])
+		formatString: 0
+		lineageTag: 3047b415-7e75-40f5-8d9c-de1ed702c48d
+
+	measure %PCD =
+			
+			DIVIDE(
+			    CALCULATE(COUNTROWS(F_BASE), F_BASE[PCD] = "Sim"),
+			    COUNTROWS(F_BASE))
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: ce20361a-048b-4476-9dd3-6a2124a2b4a1
+
+	measure %Estagio =
+			
+			DIVIDE(
+			    CALCULATE(COUNTROWS(F_BASE), din_estagio[ESTAGIO] = "Sim"),
+			    COUNTROWS(F_BASE))
+		formatString: 0.000%;-0.000%;0.000%
+		lineageTag: 3eb32cdc-1b95-4357-ad3e-176d56f400ef
+
+	measure AnoMaisMatriculas = ```
+			
+			CALCULATE(
+			    MAX(F_BASE[Ano]),
+			    FILTER(
+			        VALUES(F_BASE[Ano]),
+			        CALCULATE(COUNTROWS(F_BASE)) = 
+			        CALCULATE(MAXX(ALL(F_BASE[Ano]), CALCULATE(COUNTROWS(F_BASE))))
+			    )
+			)
+			```
+		lineageTag: 90119616-9ee4-47a7-b592-2f03fcc234ad
+
+	measure Matriculas_2014 =
+			
+			CALCULATE(
+			    COUNTROWS(F_BASE),
+			    FILTER(F_BASE, F_BASE[Ano] = 2014)
+			)
+		formatString: 0
+		lineageTag: 75420de3-26a8-4a49-bf65-1c4c3e9bd516
+
+	partition GERAL = m
+		mode: import
+		source =
+				let
+				    Fonte = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [#"Coluna 1" = _t]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Fonte,{{"Coluna 1", type text}}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Tipo Alterado",{"Coluna 1"})
+				in
+				    #"Colunas Removidas"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,4823 @@
+cultureInfo pt-BR
+
+	linguisticMetadata =
+			{
+			  "Version": "3.5.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "f_base": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "f base": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "F_BASE": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "base": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "f headquarters": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "f center": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "f seat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "f station": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "headquarters": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "center": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "seat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "station": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "f pier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.aluno": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "Alunos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aluno": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.matricula": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "Matricula"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "matricula": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.end": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "End"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "end": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "completion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "conclusion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "expiration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "close": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "finish": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "stop": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "closing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.foto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "Foto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "foto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.cpf": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "CPF"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cpf": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.curso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "Curso"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "curso": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.exatas_humana": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "EXATAS HUMANAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "exatas humana": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "exata humana": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.img__exata": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "IMG  EXATAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "img  exata": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "img exata": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.nota_de_aprovação": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "Nota de Aprovação"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nota de aprovação": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "notum de aprovação": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.campus": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "Campus"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "campus": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "property": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "estate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "site": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.turno": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "Turno"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "turno": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.mensalidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "Mensalidade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mensalidade": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.situação": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "Situação"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "situação": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.genero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "GENERO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "genero": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.idade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "IDADE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "idade": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.pegou_DP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "Pegou DP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pegou DP": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.pcd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "PCD"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "pcd": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.estagio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "ESTAGIO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "estagio": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.dp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "DPS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "dp": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.pego_diploma": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "PEGO DIPLOMA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "pego diploma": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pego qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "pego certificate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "pego credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.icone_diploma": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "ICONE DIPLOMA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "icone diploma": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "icone qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "icone certificate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "icone credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "din_curso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_cursos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "din curso": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "din_cursos": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "din_curso.curso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_cursos",
+			          "ConceptualProperty": "Curso"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curso": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "din_exatas_humana": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_exatas_humanas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "din exatas humana": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "din exata humana": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "din_exatas_humanas": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "din_exatas_humana.exatas_humana": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_exatas_humanas",
+			          "ConceptualProperty": "EXATAS HUMANAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "exatas humana": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "exata humana": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "din_campus": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_campus"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "din campus": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "din_campus": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "din property": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "din estate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "din site": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "din_campus.campus": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_campus",
+			          "ConceptualProperty": "Campus"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "campus": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "property": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "estate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "site": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "din_turno": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_turno"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "din turno": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "din_turno": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "din_turno.turno": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_turno",
+			          "ConceptualProperty": "Turno"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "turno": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "din_situação": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_situação"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "din situação": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "din_situação": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "din_situação.situação": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_situação",
+			          "ConceptualProperty": "Situação"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "situação": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "din_genero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_genero"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "din genero": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "din_genero": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "din_genero.genero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_genero",
+			          "ConceptualProperty": "GENERO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "genero": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "din_PCD": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_PCD"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "din PCD": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "din_PCD": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "din_PCD.pcd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_PCD",
+			          "ConceptualProperty": "PCD"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pcd": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "din_estagio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_estagio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "din estagio": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "din_estagio": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "din_estagio.estagio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_estagio",
+			          "ConceptualProperty": "ESTAGIO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "estagio": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "din_DP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_DPS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "din DP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "din_DPS": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "din_DP.dp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_DPS",
+			          "ConceptualProperty": "DPS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dp": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.fat_inadimplente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "FAT INADIMPLENTE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fat inadimplente": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "INADIMPLENTE": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.tt_matriculas": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "TT MATRICULAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tt matriculas": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.media_idade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "MEDIA IDADE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "media idade": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.fat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "FAT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fat": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "overweight": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "plump": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "stout": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "heavy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "fatty": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "FATURAMENTO": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "medida.proc_tt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "% PROC TT"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% proc tt": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage proc tt": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct proc tt": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_aluno": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS ALUNOS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "medidas aluno": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "medida aluno": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_aluno.nome_aluno": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS ALUNOS",
+			          "ConceptualProperty": "NOME ALUNO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nome aluno": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_aluno.endereço": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS ALUNOS",
+			          "ConceptualProperty": "ENDEREÇO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "endereço": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_aluno.cpf": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS ALUNOS",
+			          "ConceptualProperty": "CPF"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cpf": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_aluno.mesalidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS ALUNOS",
+			          "ConceptualProperty": "MESALIDADE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mesalidade": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_aluno.turno": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS ALUNOS",
+			          "ConceptualProperty": "TURNO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "turno": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_aluno.sexo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS ALUNOS",
+			          "ConceptualProperty": "SEXO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sexo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_aluno.idade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS ALUNOS",
+			          "ConceptualProperty": "IDADE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "idade": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_aluno.curso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS ALUNOS",
+			          "ConceptualProperty": "CURSO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curso": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_aluno.campus": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS ALUNOS",
+			          "ConceptualProperty": "CAMPUS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "campus": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "property": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "estate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "site": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_aluno.dp": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS ALUNOS",
+			          "ConceptualProperty": "DP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dp": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medidas_aluno.ra": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS ALUNOS",
+			          "ConceptualProperty": "RA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ra": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "din_aluno": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_alunos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "din aluno": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "din_alunos": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "din_aluno.aluno": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_alunos",
+			          "ConceptualProperty": "Alunos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "aluno": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "din_aluno.matricula": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_alunos",
+			          "ConceptualProperty": "Matricula"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "matricula": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "din_aluno.pegou_DP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_alunos",
+			          "ConceptualProperty": "Pegou DP"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pegou DP": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "din_pego_dip": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_pego_dip"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "din pego dip": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "din_pego_dip": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "din pego depression": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "din pego concavity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "din pego hollow": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "din pego incline": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "din pego slope": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "din pego dint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "din pego swim": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "din pego plunge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "din pego bathe": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "din pego bath": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        }
+			      ]
+			    },
+			    "din_pego_dip.pego_diploma": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_pego_dip",
+			          "ConceptualProperty": "PEGO DIPLOMA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pego diploma": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pego qualification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "pego certificate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "pego credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "medida.tt_não_pago": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DIAL GAUGE",
+			          "ConceptualProperty": "TT NÃO PAGO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tt não pago": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.não_pago": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "% NÃO PAGO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% não pago": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage não pago": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct não pago": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "medida.fat_reais": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "FAT REAIS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fat reais": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.total_inadimplentes": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "TOTAL INADIMPLENTES"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total inadimplentes": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate inadimplente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall inadimplente": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "ALUNOS DEVEDORES": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "f_base.form_pgto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "F_BASE",
+			          "ConceptualProperty": "FORM PGTO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "form pgto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.tt_pago": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "TT PAGO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tt pago": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "medida.pago": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "MEDIDAS",
+			          "ConceptualProperty": "% PAGO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "% pago": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage pago": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "pct pago": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "dial_gauge": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DIAL GAUGE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dial gauge": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "gauge": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dial device": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dial tester": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "device": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "tester": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "dial instrument": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "dial measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "dial meter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "dial scale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "instrument": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "measure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "dial_gauge.valor_min": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DIAL GAUGE",
+			          "ConceptualProperty": "VALOR MIN"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "valor min": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "valor minimum": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "dial_gauge.limite": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DIAL GAUGE",
+			          "ConceptualProperty": "LIMITE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "limite": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dial_gauge.intermediario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DIAL GAUGE",
+			          "ConceptualProperty": "INTERMEDIARIO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "intermediario": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "dial_gauge.tt_matri_limite": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "DIAL GAUGE",
+			          "ConceptualProperty": "TT MATRI LIMITE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tt matri limite": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "geral": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "GERAL"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "geral": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "geral.qtd_por_estágio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "GERAL",
+			          "ConceptualProperty": "Qtd por Estágio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "qtd por estágio": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "geral.qtd_por_MATRICULA": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "GERAL",
+			          "ConceptualProperty": "Qtd por MATRICULA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "qtd por MATRICULA": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "geral.pcd": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "GERAL",
+			          "ConceptualProperty": "%PCD"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "%pcd": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage pcd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "pct pcd": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "PERCENTUAL PCD": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "din_form_pgto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_form pgto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "din_form pgto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "din_form_pgto.form_pgto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "din_form pgto",
+			          "ConceptualProperty": "FORM PGTO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "form pgto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "geral.estagio": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "GERAL",
+			          "ConceptualProperty": "%Estagio"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "%estagio": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage estagio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "pct estagio": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "ALUNOS ESTAGIANDO": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "geral.ano_mais_matriculas": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "GERAL",
+			          "ConceptualProperty": "AnoMaisMatriculas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano mais matriculas": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "AnoMaisMatriculas": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Ano Com Mais Matriculas": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "geral.matriculas_2014": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "GERAL",
+			          "ConceptualProperty": "Matriculas_2014"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "matriculas 2014": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Matriculas_2014": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "f_base_has_din_pego_dip": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "din_pego_dip": {
+			          "Target": {
+			            "Entity": "din_pego_dip"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "din_pego_dip"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_din_pego_dips"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_pego_dip"
+			            },
+			            "Object": {
+			              "Role": "f_base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_pego_dips_have_f_bases"
+			        }
+			      ]
+			    },
+			    "f_base_has_din_aluno": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "din_aluno": {
+			          "Target": {
+			            "Entity": "din_aluno"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "din_aluno"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_din_alunos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_aluno"
+			            },
+			            "Object": {
+			              "Role": "f_base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_alunos_have_f_bases"
+			        }
+			      ]
+			    },
+			    "f_base_has_din_DP": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "din_DP": {
+			          "Target": {
+			            "Entity": "din_DP"
+			          },
+			          "Nouns": [
+			            {
+			              "dp": {
+			                "State": "Generated"
+			              }
+			            }
+			          ]
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "din_DP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_din_DP"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_DP"
+			            },
+			            "Object": {
+			              "Role": "f_base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_DP_have_f_bases"
+			        }
+			      ]
+			    },
+			    "f_base_has_din_estagio": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "din_estagio": {
+			          "Target": {
+			            "Entity": "din_estagio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "din_estagio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_din_estagios"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_estagio"
+			            },
+			            "Object": {
+			              "Role": "f_base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_estagios_have_f_bases"
+			        }
+			      ]
+			    },
+			    "f_base_has_din_PCD": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "din_PCD": {
+			          "Target": {
+			            "Entity": "din_PCD"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "din_PCD"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_din_PCDs"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_PCD"
+			            },
+			            "Object": {
+			              "Role": "f_base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_PCDs_have_f_bases"
+			        }
+			      ]
+			    },
+			    "f_base_has_din_genero": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "din_genero": {
+			          "Target": {
+			            "Entity": "din_genero"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "din_genero"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_din_generos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_genero"
+			            },
+			            "Object": {
+			              "Role": "f_base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_generos_have_f_bases"
+			        }
+			      ]
+			    },
+			    "f_base_has_din_situação": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "din_situação": {
+			          "Target": {
+			            "Entity": "din_situação"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "din_situação"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_din_situaçãos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_situação"
+			            },
+			            "Object": {
+			              "Role": "f_base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_situaçãos_have_f_bases"
+			        }
+			      ]
+			    },
+			    "f_base_has_din_turno": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "din_turno": {
+			          "Target": {
+			            "Entity": "din_turno"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "din_turno"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_din_turnos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_turno"
+			            },
+			            "Object": {
+			              "Role": "f_base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_turnos_have_f_bases"
+			        }
+			      ]
+			    },
+			    "f_base_has_din_campus": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "din_campus": {
+			          "Target": {
+			            "Entity": "din_campus"
+			          },
+			          "Nouns": [
+			            {
+			              "campus": {
+			                "State": "Generated"
+			              }
+			            }
+			          ]
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "din_campus"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_din_campuses"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_campus"
+			            },
+			            "Object": {
+			              "Role": "f_base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_campuses_have_f_bases"
+			        }
+			      ]
+			    },
+			    "f_base_has_din_exatas_humana": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "din_exatas_humana": {
+			          "Target": {
+			            "Entity": "din_exatas_humana"
+			          },
+			          "Nouns": [
+			            {
+			              "exatas humana": {
+			                "State": "Generated"
+			              }
+			            }
+			          ]
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "din_exatas_humana"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_din_exatas_humana"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_exatas_humana"
+			            },
+			            "Object": {
+			              "Role": "f_base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_exatas_humana_have_f_bases"
+			        }
+			      ]
+			    },
+			    "f_base_has_din_curso": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "din_curso": {
+			          "Target": {
+			            "Entity": "din_curso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "din_curso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_din_cursos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_curso"
+			            },
+			            "Object": {
+			              "Role": "f_base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_cursos_have_f_bases"
+			        }
+			      ]
+			    },
+			    "f_base_has_geral_matriculas_2014": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "geral.matriculas_2014": {
+			          "Target": {
+			            "Entity": "geral.matriculas_2014"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "geral.matriculas_2014"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_matriculas_2014"
+			        }
+			      ]
+			    },
+			    "f_base_has_geral_ano_mais_matriculas": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "geral.ano_mais_matriculas": {
+			          "Target": {
+			            "Entity": "geral.ano_mais_matriculas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "geral.ano_mais_matriculas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_ano_mais_matriculas"
+			        }
+			      ]
+			    },
+			    "f_base_has_geral_estagio": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "geral.estagio": {
+			          "Target": {
+			            "Entity": "geral.estagio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "geral.estagio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_estagio"
+			        }
+			      ]
+			    },
+			    "din_form_pgto_has_form_pgto": {
+			      "Binding": {
+			        "ConceptualEntity": "din_form pgto"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "din_form_pgto": {
+			          "Target": {
+			            "Entity": "din_form_pgto"
+			          }
+			        },
+			        "din_form_pgto.form_pgto": {
+			          "Target": {
+			            "Entity": "din_form_pgto.form_pgto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_form_pgto"
+			            },
+			            "Object": {
+			              "Role": "din_form_pgto.form_pgto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_form_pgtos_have_form_pgtos"
+			        }
+			      ]
+			    },
+			    "f_base_has_geral_pcd": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "geral.pcd": {
+			          "Target": {
+			            "Entity": "geral.pcd"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "geral.pcd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_pcd"
+			        }
+			      ]
+			    },
+			    "f_base_has_geral_qtd_por_MATRICULA": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "geral.qtd_por_MATRICULA": {
+			          "Target": {
+			            "Entity": "geral.qtd_por_MATRICULA"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "geral.qtd_por_MATRICULA"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_qtd_por_MATRICULA"
+			        }
+			      ]
+			    },
+			    "f_base_has_geral_qtd_por_estágio": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "geral.qtd_por_estágio": {
+			          "Target": {
+			            "Entity": "geral.qtd_por_estágio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "geral.qtd_por_estágio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_qtd_por_estágio"
+			        }
+			      ]
+			    },
+			    "f_base_has_dial_gauge_tt_matri_limite": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "dial_gauge.tt_matri_limite": {
+			          "Target": {
+			            "Entity": "dial_gauge.tt_matri_limite"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "dial_gauge.tt_matri_limite"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_tt_matri_limite"
+			        }
+			      ]
+			    },
+			    "f_base_has_dial_gauge_intermediario": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "dial_gauge.intermediario": {
+			          "Target": {
+			            "Entity": "dial_gauge.intermediario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "dial_gauge.intermediario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_intermediario"
+			        }
+			      ]
+			    },
+			    "f_base_has_dial_gauge_limite": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "dial_gauge.limite": {
+			          "Target": {
+			            "Entity": "dial_gauge.limite"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "dial_gauge.limite"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_limite"
+			        }
+			      ]
+			    },
+			    "dial_gauge_has_valor_min": {
+			      "Binding": {
+			        "ConceptualEntity": "DIAL GAUGE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dial_gauge": {
+			          "Target": {
+			            "Entity": "dial_gauge"
+			          }
+			        },
+			        "dial_gauge.valor_min": {
+			          "Target": {
+			            "Entity": "dial_gauge.valor_min"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dial_gauge"
+			            },
+			            "Object": {
+			              "Role": "dial_gauge.valor_min"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dial_gauges_have_valor_min"
+			        }
+			      ]
+			    },
+			    "f_base_has_medida_pago": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "medida.pago": {
+			          "Target": {
+			            "Entity": "medida.pago"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "medida.pago"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have__pago"
+			        }
+			      ]
+			    },
+			    "f_base_has_medida_tt_pago": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "medida.tt_pago": {
+			          "Target": {
+			            "Entity": "medida.tt_pago"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "medida.tt_pago"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_tt_pago"
+			        }
+			      ]
+			    },
+			    "f_base_has_medida_total_inadimplentes": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "medida.total_inadimplentes": {
+			          "Target": {
+			            "Entity": "medida.total_inadimplentes"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "medida.total_inadimplentes"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_total_inadimplentes"
+			        }
+			      ]
+			    },
+			    "f_base_has_medida_fat_reais": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "medida.fat_reais": {
+			          "Target": {
+			            "Entity": "medida.fat_reais"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "medida.fat_reais"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_fat_reais"
+			        }
+			      ]
+			    },
+			    "f_base_has_medida_não_pago": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "medida.não_pago": {
+			          "Target": {
+			            "Entity": "medida.não_pago"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "medida.não_pago"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have__não_pago"
+			        }
+			      ]
+			    },
+			    "f_base_has_medida_tt_não_pago": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "medida.tt_não_pago": {
+			          "Target": {
+			            "Entity": "medida.tt_não_pago"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "medida.tt_não_pago"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_tt_não_pago"
+			        }
+			      ]
+			    },
+			    "din_pego_dip_has_pego_diploma": {
+			      "Binding": {
+			        "ConceptualEntity": "din_pego_dip"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "din_pego_dip": {
+			          "Target": {
+			            "Entity": "din_pego_dip"
+			          }
+			        },
+			        "din_pego_dip.pego_diploma": {
+			          "Target": {
+			            "Entity": "din_pego_dip.pego_diploma"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_pego_dip"
+			            },
+			            "Object": {
+			              "Role": "din_pego_dip.pego_diploma"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_pego_dips_have_pego_diplomas"
+			        }
+			      ]
+			    },
+			    "din_aluno_has_pegou_DP": {
+			      "Binding": {
+			        "ConceptualEntity": "din_alunos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "din_aluno": {
+			          "Target": {
+			            "Entity": "din_aluno"
+			          }
+			        },
+			        "din_aluno.pegou_DP": {
+			          "Target": {
+			            "Entity": "din_aluno.pegou_DP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_aluno"
+			            },
+			            "Object": {
+			              "Role": "din_aluno.pegou_DP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_alunos_have_pegou_DP"
+			        }
+			      ]
+			    },
+			    "din_aluno_has_matricula": {
+			      "Binding": {
+			        "ConceptualEntity": "din_alunos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "din_aluno": {
+			          "Target": {
+			            "Entity": "din_aluno"
+			          }
+			        },
+			        "din_aluno.matricula": {
+			          "Target": {
+			            "Entity": "din_aluno.matricula"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_aluno"
+			            },
+			            "Object": {
+			              "Role": "din_aluno.matricula"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_alunos_have_matriculas"
+			        }
+			      ]
+			    },
+			    "din_aluno_has_aluno": {
+			      "Binding": {
+			        "ConceptualEntity": "din_alunos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "din_aluno": {
+			          "Target": {
+			            "Entity": "din_aluno"
+			          }
+			        },
+			        "din_aluno.aluno": {
+			          "Target": {
+			            "Entity": "din_aluno.aluno"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_aluno"
+			            },
+			            "Object": {
+			              "Role": "din_aluno.aluno"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_alunos_have_alunos"
+			        }
+			      ]
+			    },
+			    "medidas_aluno_has_ra": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS ALUNOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medidas_aluno": {
+			          "Target": {
+			            "Entity": "medidas_aluno"
+			          }
+			        },
+			        "medidas_aluno.ra": {
+			          "Target": {
+			            "Entity": "medidas_aluno.ra"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medidas_aluno"
+			            },
+			            "Object": {
+			              "Role": "medidas_aluno.ra"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_alunos_have_ra"
+			        }
+			      ]
+			    },
+			    "medidas_aluno_has_dp": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS ALUNOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medidas_aluno": {
+			          "Target": {
+			            "Entity": "medidas_aluno"
+			          }
+			        },
+			        "medidas_aluno.dp": {
+			          "Target": {
+			            "Entity": "medidas_aluno.dp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medidas_aluno"
+			            },
+			            "Object": {
+			              "Role": "medidas_aluno.dp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_alunos_have_dp"
+			        }
+			      ]
+			    },
+			    "medidas_aluno_has_campus": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS ALUNOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medidas_aluno": {
+			          "Target": {
+			            "Entity": "medidas_aluno"
+			          }
+			        },
+			        "medidas_aluno.campus": {
+			          "Target": {
+			            "Entity": "medidas_aluno.campus"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medidas_aluno"
+			            },
+			            "Object": {
+			              "Role": "medidas_aluno.campus"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_alunos_have_campus"
+			        }
+			      ]
+			    },
+			    "medidas_aluno_has_curso": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS ALUNOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medidas_aluno": {
+			          "Target": {
+			            "Entity": "medidas_aluno"
+			          }
+			        },
+			        "medidas_aluno.curso": {
+			          "Target": {
+			            "Entity": "medidas_aluno.curso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medidas_aluno"
+			            },
+			            "Object": {
+			              "Role": "medidas_aluno.curso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_alunos_have_curso"
+			        }
+			      ]
+			    },
+			    "medidas_aluno_has_idade": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS ALUNOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medidas_aluno": {
+			          "Target": {
+			            "Entity": "medidas_aluno"
+			          }
+			        },
+			        "medidas_aluno.idade": {
+			          "Target": {
+			            "Entity": "medidas_aluno.idade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medidas_aluno"
+			            },
+			            "Object": {
+			              "Role": "medidas_aluno.idade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_alunos_have_idade"
+			        }
+			      ]
+			    },
+			    "medidas_aluno_has_sexo": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS ALUNOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medidas_aluno": {
+			          "Target": {
+			            "Entity": "medidas_aluno"
+			          }
+			        },
+			        "medidas_aluno.sexo": {
+			          "Target": {
+			            "Entity": "medidas_aluno.sexo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medidas_aluno"
+			            },
+			            "Object": {
+			              "Role": "medidas_aluno.sexo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_alunos_have_sexo"
+			        }
+			      ]
+			    },
+			    "medidas_aluno_has_turno": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS ALUNOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medidas_aluno": {
+			          "Target": {
+			            "Entity": "medidas_aluno"
+			          }
+			        },
+			        "medidas_aluno.turno": {
+			          "Target": {
+			            "Entity": "medidas_aluno.turno"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medidas_aluno"
+			            },
+			            "Object": {
+			              "Role": "medidas_aluno.turno"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_alunos_have_turno"
+			        }
+			      ]
+			    },
+			    "medidas_aluno_has_mesalidade": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS ALUNOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medidas_aluno": {
+			          "Target": {
+			            "Entity": "medidas_aluno"
+			          }
+			        },
+			        "medidas_aluno.mesalidade": {
+			          "Target": {
+			            "Entity": "medidas_aluno.mesalidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medidas_aluno"
+			            },
+			            "Object": {
+			              "Role": "medidas_aluno.mesalidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_alunos_have_mesalidade"
+			        }
+			      ]
+			    },
+			    "medidas_aluno_has_cpf": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS ALUNOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medidas_aluno": {
+			          "Target": {
+			            "Entity": "medidas_aluno"
+			          }
+			        },
+			        "medidas_aluno.cpf": {
+			          "Target": {
+			            "Entity": "medidas_aluno.cpf"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medidas_aluno"
+			            },
+			            "Object": {
+			              "Role": "medidas_aluno.cpf"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_alunos_have_cpf"
+			        }
+			      ]
+			    },
+			    "medidas_aluno_has_endereço": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS ALUNOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medidas_aluno": {
+			          "Target": {
+			            "Entity": "medidas_aluno"
+			          }
+			        },
+			        "medidas_aluno.endereço": {
+			          "Target": {
+			            "Entity": "medidas_aluno.endereço"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medidas_aluno"
+			            },
+			            "Object": {
+			              "Role": "medidas_aluno.endereço"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_alunos_have_endereço"
+			        }
+			      ]
+			    },
+			    "medidas_aluno_has_nome_aluno": {
+			      "Binding": {
+			        "ConceptualEntity": "MEDIDAS ALUNOS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "medidas_aluno": {
+			          "Target": {
+			            "Entity": "medidas_aluno"
+			          }
+			        },
+			        "medidas_aluno.nome_aluno": {
+			          "Target": {
+			            "Entity": "medidas_aluno.nome_aluno"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "medidas_aluno"
+			            },
+			            "Object": {
+			              "Role": "medidas_aluno.nome_aluno"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "medidas_alunos_have_nome_aluno"
+			        }
+			      ]
+			    },
+			    "f_base_has_medida_proc_tt": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "medida.proc_tt": {
+			          "Target": {
+			            "Entity": "medida.proc_tt"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "medida.proc_tt"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have__proc_tt"
+			        }
+			      ]
+			    },
+			    "f_base_has_medida_fat": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "medida.fat": {
+			          "Target": {
+			            "Entity": "medida.fat"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "medida.fat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_fat"
+			        }
+			      ]
+			    },
+			    "f_base_has_medida_media_idade": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "medida.media_idade": {
+			          "Target": {
+			            "Entity": "medida.media_idade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "medida.media_idade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_media_idade"
+			        }
+			      ]
+			    },
+			    "f_base_has_medida_tt_matriculas": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "medida.tt_matriculas": {
+			          "Target": {
+			            "Entity": "medida.tt_matriculas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "medida.tt_matriculas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_tt_matriculas"
+			        }
+			      ]
+			    },
+			    "f_base_has_medida_fat_inadimplente": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "medida.fat_inadimplente": {
+			          "Target": {
+			            "Entity": "medida.fat_inadimplente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "medida.fat_inadimplente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_fat_inadimplente"
+			        }
+			      ]
+			    },
+			    "din_DP_has_dp": {
+			      "Binding": {
+			        "ConceptualEntity": "din_DPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "din_DP": {
+			          "Target": {
+			            "Entity": "din_DP"
+			          }
+			        },
+			        "din_DP.dp": {
+			          "Target": {
+			            "Entity": "din_DP.dp"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_DP"
+			            },
+			            "Object": {
+			              "Role": "din_DP.dp"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_DP_have_dp"
+			        }
+			      ]
+			    },
+			    "din_estagio_has_estagio": {
+			      "Binding": {
+			        "ConceptualEntity": "din_estagio"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "din_estagio": {
+			          "Target": {
+			            "Entity": "din_estagio"
+			          }
+			        },
+			        "din_estagio.estagio": {
+			          "Target": {
+			            "Entity": "din_estagio.estagio"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_estagio"
+			            },
+			            "Object": {
+			              "Role": "din_estagio.estagio"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_estagios_have_estagios"
+			        }
+			      ]
+			    },
+			    "din_PCD_has_pcd": {
+			      "Binding": {
+			        "ConceptualEntity": "din_PCD"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "din_PCD": {
+			          "Target": {
+			            "Entity": "din_PCD"
+			          }
+			        },
+			        "din_PCD.pcd": {
+			          "Target": {
+			            "Entity": "din_PCD.pcd"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_PCD"
+			            },
+			            "Object": {
+			              "Role": "din_PCD.pcd"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_PCDs_have_pcds"
+			        }
+			      ]
+			    },
+			    "din_genero_has_genero": {
+			      "Binding": {
+			        "ConceptualEntity": "din_genero"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "din_genero": {
+			          "Target": {
+			            "Entity": "din_genero"
+			          }
+			        },
+			        "din_genero.genero": {
+			          "Target": {
+			            "Entity": "din_genero.genero"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_genero"
+			            },
+			            "Object": {
+			              "Role": "din_genero.genero"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_generos_have_generos"
+			        }
+			      ]
+			    },
+			    "din_situação_has_situação": {
+			      "Binding": {
+			        "ConceptualEntity": "din_situação"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "din_situação": {
+			          "Target": {
+			            "Entity": "din_situação"
+			          }
+			        },
+			        "din_situação.situação": {
+			          "Target": {
+			            "Entity": "din_situação.situação"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_situação"
+			            },
+			            "Object": {
+			              "Role": "din_situação.situação"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_situaçãos_have_situaçãos"
+			        }
+			      ]
+			    },
+			    "din_turno_has_turno": {
+			      "Binding": {
+			        "ConceptualEntity": "din_turno"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "din_turno": {
+			          "Target": {
+			            "Entity": "din_turno"
+			          }
+			        },
+			        "din_turno.turno": {
+			          "Target": {
+			            "Entity": "din_turno.turno"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_turno"
+			            },
+			            "Object": {
+			              "Role": "din_turno.turno"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_turnos_have_turnos"
+			        }
+			      ]
+			    },
+			    "din_campus_has_campus": {
+			      "Binding": {
+			        "ConceptualEntity": "din_campus"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "din_campus": {
+			          "Target": {
+			            "Entity": "din_campus"
+			          }
+			        },
+			        "din_campus.campus": {
+			          "Target": {
+			            "Entity": "din_campus.campus"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_campus"
+			            },
+			            "Object": {
+			              "Role": "din_campus.campus"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_campuses_have_campuses"
+			        }
+			      ]
+			    },
+			    "din_exatas_humana_has_exatas_humana": {
+			      "Binding": {
+			        "ConceptualEntity": "din_exatas_humanas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "din_exatas_humana": {
+			          "Target": {
+			            "Entity": "din_exatas_humana"
+			          }
+			        },
+			        "din_exatas_humana.exatas_humana": {
+			          "Target": {
+			            "Entity": "din_exatas_humana.exatas_humana"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_exatas_humana"
+			            },
+			            "Object": {
+			              "Role": "din_exatas_humana.exatas_humana"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_exatas_humana_have_exatas_humana"
+			        }
+			      ]
+			    },
+			    "din_curso_has_curso": {
+			      "Binding": {
+			        "ConceptualEntity": "din_cursos"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "din_curso": {
+			          "Target": {
+			            "Entity": "din_curso"
+			          }
+			        },
+			        "din_curso.curso": {
+			          "Target": {
+			            "Entity": "din_curso.curso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_curso"
+			            },
+			            "Object": {
+			              "Role": "din_curso.curso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_cursos_have_cursos"
+			        }
+			      ]
+			    },
+			    "f_base_has_icone_diploma": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "f_base.icone_diploma": {
+			          "Target": {
+			            "Entity": "f_base.icone_diploma"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "f_base.icone_diploma"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_icone_diplomas"
+			        }
+			      ]
+			    },
+			    "f_base_has_pegou_DP": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "f_base.pegou_DP": {
+			          "Target": {
+			            "Entity": "f_base.pegou_DP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "f_base.pegou_DP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_pegou_DP"
+			        }
+			      ]
+			    },
+			    "f_base_has_idade": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "f_base.idade": {
+			          "Target": {
+			            "Entity": "f_base.idade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "f_base.idade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_idades"
+			        }
+			      ]
+			    },
+			    "f_base_has_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "f_base.ano": {
+			          "Target": {
+			            "Entity": "f_base.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "f_base.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_anos"
+			        }
+			      ]
+			    },
+			    "f_base_has_mensalidade": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "f_base.mensalidade": {
+			          "Target": {
+			            "Entity": "f_base.mensalidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "f_base.mensalidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_mensalidades"
+			        }
+			      ]
+			    },
+			    "f_base_has_nota_de_aprovação": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "f_base.nota_de_aprovação": {
+			          "Target": {
+			            "Entity": "f_base.nota_de_aprovação"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "f_base.nota_de_aprovação"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_nota_de_aprovaçãos"
+			        }
+			      ]
+			    },
+			    "f_base_has_img__exata": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "f_base.img__exata": {
+			          "Target": {
+			            "Entity": "f_base.img__exata"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "f_base.img__exata"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_img__exatas"
+			        }
+			      ]
+			    },
+			    "f_base_has_cpf": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "f_base.cpf": {
+			          "Target": {
+			            "Entity": "f_base.cpf"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "f_base.cpf"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_cpfs"
+			        }
+			      ]
+			    },
+			    "f_base_has_foto": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "f_base.foto": {
+			          "Target": {
+			            "Entity": "f_base.foto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "f_base.foto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_fotos"
+			        }
+			      ]
+			    },
+			    "f_base_has_end": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "f_base.end": {
+			          "Target": {
+			            "Entity": "f_base.end"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "f_base.end"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_ends"
+			        }
+			      ]
+			    },
+			    "f_base_has_aluno": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "f_base.aluno": {
+			          "Target": {
+			            "Entity": "f_base.aluno"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "f_base.aluno"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_alunos"
+			        }
+			      ]
+			    },
+			    "f_base_has_din_form_pgto": {
+			      "Binding": {
+			        "ConceptualEntity": "F_BASE"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "f_base": {
+			          "Target": {
+			            "Entity": "f_base"
+			          }
+			        },
+			        "din_form_pgto": {
+			          "Target": {
+			            "Entity": "din_form_pgto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "f_base"
+			            },
+			            "Object": {
+			              "Role": "din_form_pgto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "f_bases_have_din_form_pgtos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "din_form_pgto"
+			            },
+			            "Object": {
+			              "Role": "f_base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "din_form_pgtos_have_f_bases"
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

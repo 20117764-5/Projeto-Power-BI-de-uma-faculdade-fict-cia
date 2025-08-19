@@ -1,0 +1,49 @@
+relationship AutoDetected_dd8aecf9-b4ae-442f-a5b2-14a75dc4d910
+	fromColumn: F_BASE.Curso
+	toColumn: din_cursos.Curso
+
+relationship AutoDetected_806215f6-0b64-44f0-95e0-76a1abdde21f
+	fromColumn: F_BASE.'EXATAS HUMANAS'
+	toColumn: din_exatas_humanas.'EXATAS HUMANAS'
+
+relationship AutoDetected_a17ba17e-32b4-44fb-8969-38e4692ff5ad
+	fromColumn: F_BASE.Campus
+	toColumn: din_campus.Campus
+
+relationship AutoDetected_0667211c-4484-4084-ae55-8ecbb9ea35ae
+	fromColumn: F_BASE.Turno
+	toColumn: din_turno.Turno
+
+relationship AutoDetected_26c6ecac-596b-4af0-a63e-74f71b237e8f
+	fromColumn: F_BASE.Situação
+	toColumn: din_situação.Situação
+
+relationship AutoDetected_8b10f3df-5929-4fb3-a26b-8dcf50311709
+	fromColumn: F_BASE.GENERO
+	toColumn: din_genero.GENERO
+
+relationship AutoDetected_93dce7f2-7043-4ac4-8a04-ea9cdcb8f181
+	fromColumn: F_BASE.PCD
+	toColumn: din_PCD.PCD
+
+relationship AutoDetected_985737b7-d318-47db-b0de-f2aa84e1294e
+	fromColumn: F_BASE.ESTAGIO
+	toColumn: din_estagio.ESTAGIO
+
+relationship AutoDetected_fb365178-e5b3-4302-bc67-dcfa178dc5f2
+	fromColumn: F_BASE.DPS
+	toColumn: din_DPS.DPS
+
+relationship 815a6a1a-f86f-1ee6-1e4c-afb1b0abeefe
+	crossFilteringBehavior: bothDirections
+	fromColumn: F_BASE.Matricula
+	toColumn: din_alunos.Matricula
+
+relationship AutoDetected_e0635739-ff3c-4d21-b1b0-a7558790ba8b
+	fromColumn: F_BASE.'PEGO DIPLOMA'
+	toColumn: din_pego_dip.'PEGO DIPLOMA'
+
+relationship AutoDetected_ce33b03b-bf0a-4238-8422-f3a62c13f8a2
+	fromColumn: F_BASE.'FORM PGTO'
+	toColumn: 'din_form pgto'.'FORM PGTO'
+

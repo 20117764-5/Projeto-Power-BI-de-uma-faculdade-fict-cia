@@ -1,0 +1,25 @@
+table din_cursos
+	lineageTag: f1ec9d5f-cb57-4c09-ab9e-4e1bc1cd787e
+
+	column Curso
+		dataType: string
+		lineageTag: 369e9a35-b76d-4194-b46c-22bd54abb9ca
+		summarizeBy: none
+		sourceColumn: Curso
+
+		annotation SummarizationSetBy = Automatic
+
+	partition din_cursos = m
+		mode: import
+		source =
+				let
+				    Fonte = F_BASE,
+				    #"Outras Colunas Removidas" = Table.SelectColumns(Fonte,{"Curso"}),
+				    #"Duplicatas Removidas" = Table.Distinct(#"Outras Colunas Removidas")
+				in
+				    #"Duplicatas Removidas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

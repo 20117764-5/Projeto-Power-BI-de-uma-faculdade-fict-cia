@@ -1,0 +1,214 @@
+table F_BASE
+	lineageTag: d1c3a87c-ccde-4e4e-8a1b-5ec43d463177
+
+	column Alunos
+		dataType: string
+		lineageTag: e7238cb9-e806-4e07-b571-84f05b0f58fb
+		summarizeBy: none
+		sourceColumn: Alunos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Matricula
+		dataType: string
+		lineageTag: 959480da-cdfb-47ea-9fb0-13f53854c774
+		summarizeBy: none
+		sourceColumn: Matricula
+
+		annotation SummarizationSetBy = Automatic
+
+	column End
+		dataType: string
+		lineageTag: ad997c77-c9e8-4024-aea1-7fd8d1d72871
+		summarizeBy: none
+		sourceColumn: End
+
+		annotation SummarizationSetBy = Automatic
+
+	column Foto
+		dataType: string
+		lineageTag: cadb1303-f876-4e5c-80c1-e9af6e15e55d
+		summarizeBy: none
+		sourceColumn: Foto
+
+		annotation SummarizationSetBy = Automatic
+
+	column CPF
+		dataType: string
+		lineageTag: c495c52f-adca-44de-a06d-1e75556c79f2
+		summarizeBy: none
+		sourceColumn: CPF
+
+		annotation SummarizationSetBy = Automatic
+
+	column Curso
+		dataType: string
+		lineageTag: 9fa16171-7875-4ca5-9ee1-09879508940b
+		summarizeBy: none
+		sourceColumn: Curso
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'EXATAS HUMANAS'
+		dataType: string
+		lineageTag: d8bad14c-5113-4523-9b3e-c6ee9aaf1dad
+		summarizeBy: none
+		sourceColumn: EXATAS HUMANAS
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'IMG  EXATAS'
+		dataType: string
+		lineageTag: 92520631-59ea-4f14-898f-1347aea1db25
+		summarizeBy: none
+		sourceColumn: IMG  EXATAS
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Nota de Aprovação'
+		dataType: int64
+		formatString: 0
+		lineageTag: 0702a02f-9666-4609-aa53-cbae8b6c0a0f
+		summarizeBy: sum
+		sourceColumn: Nota de Aprovação
+
+		annotation SummarizationSetBy = Automatic
+
+	column Campus
+		dataType: string
+		lineageTag: 26d89240-0fbe-4f48-a69a-a0c514571c10
+		summarizeBy: none
+		sourceColumn: Campus
+
+		annotation SummarizationSetBy = Automatic
+
+	column Turno
+		dataType: string
+		lineageTag: 6b2e5c44-af37-4bd8-a885-08b193281ecf
+		summarizeBy: none
+		sourceColumn: Turno
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mensalidade
+		dataType: double
+		formatString: "R$"\ #,0.00;-"R$"\ #,0.00;"R$"\ #,0.00
+		lineageTag: 8bb2862d-0f5d-4716-934a-6c27276677ba
+		summarizeBy: sum
+		sourceColumn: Mensalidade
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"pt-BR"}
+
+	column Ano
+		dataType: int64
+		formatString: 0
+		lineageTag: 8b2eb630-e451-46cc-8209-2f26ad1e73f0
+		summarizeBy: sum
+		sourceColumn: Ano
+
+		annotation SummarizationSetBy = Automatic
+
+	column Situação
+		dataType: string
+		lineageTag: 3cde7fe5-bdaa-448f-8b77-5190a37d3e95
+		summarizeBy: none
+		sourceColumn: Situação
+
+		annotation SummarizationSetBy = Automatic
+
+	column GENERO
+		dataType: string
+		lineageTag: 78337529-dad9-4ede-b24c-8bec257499f8
+		summarizeBy: none
+		sourceColumn: GENERO
+
+		annotation SummarizationSetBy = Automatic
+
+	column IDADE
+		dataType: int64
+		formatString: 0
+		lineageTag: a2358b7e-d038-4de4-8919-6521ba48c75a
+		summarizeBy: sum
+		sourceColumn: IDADE
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Pegou DP'
+		dataType: string
+		lineageTag: 9df53460-30f0-48d2-b4b5-834ae6c558a1
+		summarizeBy: none
+		sourceColumn: Pegou DP
+
+		annotation SummarizationSetBy = Automatic
+
+	column PCD
+		dataType: string
+		lineageTag: 5a6ef056-a9b9-477f-822e-8756c8f62af6
+		summarizeBy: none
+		sourceColumn: PCD
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTAGIO
+		dataType: string
+		lineageTag: b65f35ed-d180-4f1c-8dd3-117d097657ca
+		summarizeBy: none
+		sourceColumn: ESTAGIO
+
+		annotation SummarizationSetBy = Automatic
+
+	column DPS
+		dataType: string
+		lineageTag: 8383b73b-c5b9-4738-bda1-93ac862d56ee
+		summarizeBy: none
+		sourceColumn: DPS
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'PEGO DIPLOMA'
+		dataType: string
+		lineageTag: 027e26a0-560d-451c-b15b-c9b90579d267
+		summarizeBy: none
+		sourceColumn: PEGO DIPLOMA
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ICONE DIPLOMA' =
+			
+			IF(F_BASE[PEGO DIPLOMA] = "PEGOU DIPLOMA", "https://e7.pngegg.com/pngimages/599/892/png-clipart-x-mark-computer-icons-sign-others-miscellaneous-logo-thumbnail.png", "https://w7.pngwing.com/pngs/595/505/png-transparent-computer-icons-error-closeup-miscellaneous-text-logo-thumbnail.png")
+		lineageTag: a9e8c7c4-6659-4646-8e2b-14f414c837b0
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'FORM PGTO'
+		dataType: string
+		lineageTag: 688cb863-ed58-4a4d-92cc-c98bcf2040f0
+		summarizeBy: none
+		sourceColumn: FORM PGTO
+
+		annotation SummarizationSetBy = Automatic
+
+	partition F_BASE = m
+		mode: import
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("C:\Users\thiag\OneDrive\Ambiente de Trabalho\Power BI\Modulo 1\Novo_Material_2025\Materiais_Power_BI_Analytics\3_MODULO  - POWER_BI - Expert Sênior\4_ UNIVERSIDADE YTO\Universidade_YTO.xlsx"), null, true),
+				    Tabela13_Table = Fonte{[Item="Tabela13",Kind="Table"]}[Data],
+				    #"Tipo Alterado" = Table.TransformColumnTypes(Tabela13_Table,{{"Alunos", type text}, {"Matricula", Int64.Type}, {"End", type text}, {"Foto", type text}, {"CPF", Int64.Type}, {"Curso", type text}, {"EXATAS HUMANAS", type text}, {"IMG  EXATAS", type text}, {"Nota de Aprovação", Int64.Type}, {"Campus", type text}, {"Turno", type text}, {"Mensalidade", Int64.Type}, {"Ano", Int64.Type}, {"Situação", type text}, {"FORMA PGTO", Int64.Type}, {"GENERO", type text}, {"IDADE", Int64.Type}, {"Pegou DP", type text}, {"PCD", type text}, {"ESTAGIO", type text}, {"DPS", type text}, {"PEGO DIPLOMA", type text}}),
+				    #"Tipo Alterado1" = Table.TransformColumnTypes(#"Tipo Alterado",{{"PCD", type text}, {"Matricula", type text}, {"End", type text}, {"CPF", type text}, {"Curso", type text}, {"EXATAS HUMANAS", type text}, {"IMG  EXATAS", type text}, {"Campus", type text}, {"Turno", type text}, {"Situação", type text}, {"FORMA PGTO", type text}, {"GENERO", type text}, {"IDADE", type text}, {"Pegou DP", type text}, {"ESTAGIO", type text}, {"DPS", type text}, {"Mensalidade", type number}, {"Ano", type text}}),
+				    #"Tipo Alterado2" = Table.TransformColumnTypes(#"Tipo Alterado1",{{"IDADE", Int64.Type}}),
+				    #"Valor Substituído" = Table.ReplaceValue(#"Tipo Alterado2","CIENCIAS UHMANAS","CIENCIAS HUMANAS",Replacer.ReplaceText,{"EXATAS HUMANAS"}),
+				    #"Coluna Condicional Adicionada" = Table.AddColumn(#"Valor Substituído", "FORM PGTO", each if Text.Contains([FORMA PGTO], "1") then "CARTÃO CRÉDITO" else if Text.Contains([FORMA PGTO], "2") then "BOLETO" else if Text.Contains([FORMA PGTO], "3") then "DÉBITO AUTOMATICO" else "FORMA NÃO CADASTRADA"),
+				    #"Linhas Filtradas" = Table.SelectRows(#"Coluna Condicional Adicionada", each true),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Linhas Filtradas",{"FORMA PGTO"}),
+				    #"Tipo Alterado3" = Table.TransformColumnTypes(#"Colunas Removidas",{{"Ano", Int64.Type}})
+				in
+				    #"Tipo Alterado3"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

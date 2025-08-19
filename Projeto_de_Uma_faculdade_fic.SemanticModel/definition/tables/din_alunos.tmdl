@@ -1,0 +1,41 @@
+table din_alunos
+	lineageTag: cbc921ec-1ac7-4aad-b4e4-7ded7280bf09
+
+	column Alunos
+		dataType: string
+		lineageTag: bdff7860-e594-4ed8-af1d-802cb79a3533
+		summarizeBy: none
+		sourceColumn: Alunos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Matricula
+		dataType: string
+		lineageTag: 969f65b9-294b-4fb4-8664-89427434736b
+		summarizeBy: none
+		sourceColumn: Matricula
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Pegou DP'
+		dataType: string
+		lineageTag: 68613c13-72da-4ddf-8f2b-bae1d419a324
+		summarizeBy: none
+		sourceColumn: Pegou DP
+
+		annotation SummarizationSetBy = Automatic
+
+	partition din_alunos = m
+		mode: import
+		source =
+				let
+				    Fonte = F_BASE,
+				    #"Outras Colunas Removidas" = Table.SelectColumns(Fonte,{"Alunos", "Matricula", "Pegou DP"}),
+				    #"Duplicatas Removidas" = Table.Distinct(#"Outras Colunas Removidas", {"Matricula"})
+				in
+				    #"Duplicatas Removidas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,36 @@
+model Model
+	culture: pt-BR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: pt-BR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["F_BASE","din_cursos","din_exatas_humanas","din_campus","din_turno","din_situação","din_genero","din_PCD","din_estagio","din_DPS","MEDIDAS","MEDIDAS ALUNOS","din_alunos","din_pego_dip","DIAL GAUGE","GERAL","din_form pgto"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.140.1577.0 (25.02)+00af0910c5ca19a229c472b0dfc17a2c488f6b0a
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table F_BASE
+ref table din_cursos
+ref table din_exatas_humanas
+ref table din_campus
+ref table din_turno
+ref table din_situação
+ref table din_genero
+ref table din_PCD
+ref table din_estagio
+ref table din_DPS
+ref table MEDIDAS
+ref table 'MEDIDAS ALUNOS'
+ref table din_alunos
+ref table din_pego_dip
+ref table 'DIAL GAUGE'
+ref table GERAL
+ref table 'din_form pgto'
+
+ref cultureInfo pt-BR
+

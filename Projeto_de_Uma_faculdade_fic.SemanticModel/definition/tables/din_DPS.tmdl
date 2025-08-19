@@ -1,0 +1,25 @@
+table din_DPS
+	lineageTag: 35b598b8-318e-4e5d-80da-37c410a97b33
+
+	column DPS
+		dataType: string
+		lineageTag: 0219ef55-1682-43c0-9fb9-ac22fc411d38
+		summarizeBy: none
+		sourceColumn: DPS
+
+		annotation SummarizationSetBy = Automatic
+
+	partition din_DPS = m
+		mode: import
+		source =
+				let
+				    Fonte = F_BASE,
+				    #"Outras Colunas Removidas" = Table.SelectColumns(Fonte,{"DPS"}),
+				    #"Duplicatas Removidas" = Table.Distinct(#"Outras Colunas Removidas")
+				in
+				    #"Duplicatas Removidas"
+
+	annotation PBI_NavigationStepName = Navegação
+
+	annotation PBI_ResultType = Table
+
